@@ -1,6 +1,6 @@
-# Escuela Santaló 2027 — Análisis Funcional
+# Escuela de Invierno Luis A. Santaló 2027 — Análisis no lineal en dimensión infinita
 
-Sitio web de la Escuela Santaló 2027 (26 al 30 de julio de 2027, Universidad de Buenos Aires).
+Sitio web de la Escuela de Invierno Luis A. Santaló 2027 (26 al 30 de julio de 2027, Universidad de Buenos Aires).
 
 Es un sitio estático (HTML + CSS), pensado para publicarse con GitHub Pages.
 
