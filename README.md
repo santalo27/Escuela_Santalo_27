@@ -8,7 +8,8 @@ Es un sitio estático (HTML + CSS), pensado para publicarse con GitHub Pages.
 
 - `index.html` — página de inicio
 - `conferencias.html` — cursos y conferencias (lista tentativa de cursistas y conferencistas)
-- `cronograma.html`, `registro.html`, `info-local.html` — secciones (por ahora "En construcción")
+- `registro.html` — inscripción (formulario de Google incrustado)
+- `cronograma.html`, `info-local.html` — secciones (por ahora "En construcción")
 - `abstracts.html` — sección retirada del menú
 - `assets/estilo.css` — estilos compartidos
 - `assets/fondo.png` — imagen de fondo de la portada
