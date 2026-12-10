@@ -169,3 +169,38 @@ footer {
   .barra { position: static; background: var(--oscuro); padding: 1rem; }
   .portada { padding-top: 4rem; }
 }
+
+/* ---------- Cursistas y conferencistas ---------- */
+main h2 {
+  font-size: 1.6rem;
+  margin: 0 0 0.3rem;
+}
+
+.aviso {
+  color: #666;
+  margin-top: 0;
+}
+
+.personas {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.personas li {
+  padding: 1rem 0 1rem 1rem;
+  border-left: 3px solid var(--acento);
+  margin-bottom: 1rem;
+  background: var(--gris);
+}
+
+.personas .nombre {
+  display: block;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.personas .filiacion {
+  display: block;
+  color: #555;
+}
